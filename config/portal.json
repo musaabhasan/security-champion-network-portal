@@ -1,0 +1,86 @@
+{
+  "slug": "security-champion-network-portal",
+  "title": "Security Champion Network Portal",
+  "short_name": "SCNP",
+  "tagline": "A coordination portal for building, measuring, and scaling security champion networks across departments.",
+  "book": {
+    "title": "Artificial Intelligence for Security Culture Transformation",
+    "author": "Musaab Hasan",
+    "url": "https://www.amazon.com/Artificial-Intelligence-Security-Culture-Transformation/dp/3639876954",
+    "alignment": "Chapter 14: Building a Culture of Cybersecurity and Resilience",
+    "theme": "Internal advocacy, peer influence, recognition, leadership reinforcement, and culture-building networks."
+  },
+  "dimensions": [
+    {
+      "key": "coverage",
+      "label": "Champion Coverage",
+      "description": "Measures champion presence across functions, sites, and critical teams.",
+      "weight": 1.2
+    },
+    {
+      "key": "mission_completion",
+      "label": "Mission Completion",
+      "description": "Tracks completion of monthly security culture missions.",
+      "weight": 1.0
+    },
+    {
+      "key": "peer_coaching",
+      "label": "Peer Coaching",
+      "description": "Measures quality and frequency of peer-to-peer support.",
+      "weight": 1.1
+    },
+    {
+      "key": "reporting_influence",
+      "label": "Reporting Influence",
+      "description": "Connects champion activity to higher-quality issue reporting.",
+      "weight": 1.05
+    },
+    {
+      "key": "recognition",
+      "label": "Recognition Health",
+      "description": "Tracks whether contributions are visible and rewarded.",
+      "weight": 0.9
+    },
+    {
+      "key": "leadership_sponsorship",
+      "label": "Leadership Sponsorship",
+      "description": "Measures executive and manager reinforcement of the network.",
+      "weight": 1.15
+    }
+  ],
+  "workflows": [
+    "Map champion coverage against business-critical areas.",
+    "Launch monthly missions linked to current risk priorities.",
+    "Capture peer coaching evidence and measurable behavior outcomes.",
+    "Recognize high-impact champions and review network health quarterly."
+  ],
+  "initiatives": [
+    {
+      "title": "Monthly champion mission cycle",
+      "owner": "Security Culture",
+      "status": "active",
+      "priority": "high",
+      "impact_area": "mission_completion"
+    },
+    {
+      "title": "Champion onboarding pathway",
+      "owner": "Learning and Development",
+      "status": "planned",
+      "priority": "medium",
+      "impact_area": "coverage"
+    },
+    {
+      "title": "Recognition and impact dashboard",
+      "owner": "Communications",
+      "status": "active",
+      "priority": "medium",
+      "impact_area": "recognition"
+    }
+  ],
+  "evidence_examples": [
+    "Assessment score movement with dated evidence.",
+    "Documented behavior observations from simulations or operational workflows.",
+    "Leadership review notes, action owners, and completed improvement tasks."
+  ],
+  "accent": "#2563eb"
+}
