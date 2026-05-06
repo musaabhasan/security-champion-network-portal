@@ -1,4 +1,4 @@
-﻿# Security Champion Network Portal
+# Security Champion Network Portal
 
 A coordination portal for building, measuring, and scaling security champion networks across departments.
 
